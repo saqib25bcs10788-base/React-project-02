@@ -1,0 +1,129 @@
+/* --- 1. CSS Variables for our Theme Colors --- */
+:root {
+  --primary-color: #4f46e5;      /* Modern Indigo */
+  --primary-hover: #4338ca;
+  --success-color: #10b981;      /* Emerald Green */
+  --danger-color: #ef4444;       /* Ruby Red */
+  --bg-color: #f3f4f6;           /* Soft Light Gray */
+  --card-bg: #ffffff;            /* Pure White */
+  --text-main: #1f2937;          /* Dark Gray */
+  --text-muted: #6b7280;         /* Medium Gray */
+}
+
+/* --- 2. Global Reset --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* --- 3. Main App Layout --- */
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+main {
+  padding: 2rem !important;
+}
+
+/* --- 4. Navigation Bar Styling --- */
+nav {
+  background-color: var(--card-bg) !important;
+  padding: 1rem 2rem !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05) !important;
+  display: flex;
+  gap: 1.5rem;
+  border-radius: 0 0 12px 12px;
+  margin-bottom: 2rem;
+}
+
+nav a {
+  color: var(--text-muted) !important;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+nav a:hover, nav a:focus {
+  background-color: var(--primary-color) !important;
+  color: white !important;
+}
+
+/* --- 5. Form Inputs and Select Dropdowns --- */
+input, select {
+  border: 1px solid #d1d5db !important;
+  border-radius: 8px !important;
+  padding: 0.75rem 1rem !important;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background-color: #fff;
+}
+
+input:focus, select:focus {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15) !important;
+}
+
+/* --- 6. Buttons --- */
+button {
+  background-color: var(--primary-color) !important;
+  color: white !important;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem !important;
+  border-radius: 8px !important;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+button:hover {
+  background-color: var(--primary-hover) !important;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Override for Delete Buttons */
+button[style*="#ff4d4f"] {
+  background-color: var(--danger-color) !important;
+}
+
+/* --- 7. Cards and Dashboard Boxes --- */
+div[style*="border-radius"] {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05) !important;
+  border: none !important;
+  background-color: var(--card-bg) !important;
+  transition: transform 0.2s ease;
+}
+
+div[style*="border-radius"]:hover {
+  transform: translateY(-2px);
+}
+
+/* --- 8. Typography --- */
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-main);
+  letter-spacing: -0.025em;
+}
+
+h3 {
+  color: var(--text-main);
+  font-weight: 600;
+}
